@@ -70,9 +70,8 @@ app.use((err, req, res, next) => {
 
 // ── MongoDB + Start ────────────────────────────────────────────
 const PORT = process.env.PORT || 4000;
-
+console.log("👉 MONGODB_URI =", process.env.MONGODB_URI);
 mongoose
-  console.log("👉 MONGODB_URI =", process.env.MONGODB_URI);
   .connect(process.env.MONGODB_URI)
   .then(() => {
     console.log('[DB] MongoDB connected');
